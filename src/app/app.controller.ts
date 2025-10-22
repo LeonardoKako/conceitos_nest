@@ -14,4 +14,9 @@ export class AppController {
   getReceba(): string {
     return 'receba papai';
   }
+
+  @Get('exemplo')
+  getExemplo(): string {
+    return this.appService.getExemplo();
+  }
 }

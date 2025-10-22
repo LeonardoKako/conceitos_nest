@@ -14,3 +14,8 @@ GET {{baseUrl}}/conceitos-manual
 
 # @name ConceitosAutomaticosControllerHome
 GET {{baseUrl}}/conceitos-automatico
+
+### ConceitosManualService
+
+# @name ConceitosManualService
+GET {{baseUrl}}/conceitos-manual/home
