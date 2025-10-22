@@ -1,0 +1,16 @@
+@baseUrl = http://localhost:3000
+
+### AppControlerGetHello
+
+# @name AppControllerGetHello
+GET {{baseUrl}}/receba
+
+### ConceitosManualControllerHome
+
+# @name ConceitosManualControllerHome
+GET {{baseUrl}}/conceitos-manual
+
+### ConceitosAutomaticosControllerHome
+
+# @name ConceitosAutomaticosControllerHome
+GET {{baseUrl}}/conceitos-automatico
